@@ -63,9 +63,9 @@ and a
 I (Dan L) used the SCENARIOMIP *ext* data in the `ext_input4MIPs_aerosolProperties_ScenarioMIP_UOEXETER-ScenarioMIP-2-2-2_gnz_202201-210012.nc` file above.  As above, the 550nm data was used, and vertically integrated through each 500m deep vertical slice to create AOD, and then regridded to the required resolution, and output in the required format.  The [python code can be found here](<Attachments/CMIP7_fcg_volc/CMIP7_volcanic.ipynb>).
 Regridded to HadCM3 resolution, the timeseries [looks reasonable](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_scenariomip_202201-210012.png>).  However, there is a [slight inconsistency between the historical and SCENARIOMIP timeseries](<Attachments/CMIP7_fcg_volc/aod550_global_overlap.png>).  We think that this inconsistency is too small to worry about. 
  Finally, I produced a:  
-* [SCENARIOMIP volcanic file in the format required by HadCM3, from 2022 out to 2100](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_scenariomip_202201-210012.dat>).
+* [SCENARIOMIP volcanic file in the format required by HadCM3, from 2022 out to 2100](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_scenariomip_202201-210012.dat>).  
 The SCENARIOMIP volcanic file provided on ESGF only goes out to 2100.  The paper states that, following the historical period, the protocol consists of a 9-year ramp towards the picontrol values (see below, mean of 1850-2021).  Following this guidance, I also created a 
-* [SCENARIOMIP volcanic file in the format required by HadCM3, from 2022 out to 2300](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_scenariomip_202201-230012.dat>).
+* [SCENARIOMIP volcanic file in the format required by HadCM3, from 2022 out to 2300](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_scenariomipext_202201-230012.dat>).  
 
 *CMIP7 picontrol*
 They also provide a climatology (which is similar to the *historical*, but averaged monthly from 1850-2021).  The file is `ext_input4MIPs_aerosolProperties_CMIP_UOEXETER-CMIP-2-2-1_gnz_185001-202112-clim.nc`.  I [regridded this to HadCM3 resolution](<Attachments/CMIP7_fcg_volc/aod550_cmip7_hadcm3b_clim.png>).
