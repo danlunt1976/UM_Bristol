@@ -151,7 +151,7 @@ bc5 (and isambard) has a new installation of the UM which goes back to the origi
 * For BC5 etc, we have gone back to basics and installed from the original release (on CD’s)
 * We also needed to install korn shell which is no longer standard
 * On bc5, we had to do our own install of the intel compiler
-* On Isambard, there is no native fortran compiler so we need to use gfortran (which converts fortran to C).
+* On Isambard, there is no native fortran compiler so we need to use gfortran (which converts fortran to C; actually Steph says that "BTW, gfortran is a proper fortran compiler and does not convert to C. That was f2c, replaced by gfortran about 15 years ago").
 * This latter issue means that we have to use a different version of nupdate, which we have decided to use for all machines.
 * On bluepebble, we will have the old and new installs.
 
