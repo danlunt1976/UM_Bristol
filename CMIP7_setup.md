@@ -345,7 +345,7 @@ Set atmospheric CO₂:
 Set ocean carbon-cycle CO₂:
 
 ```
-1137 ppm
+1137.2 ppm
 ```
 
 All other settings should be the same as the control run
