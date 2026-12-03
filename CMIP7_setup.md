@@ -1,6 +1,6 @@
 [Back to HadCM3 for CMIP7](HadCM3_CMIP7.md)
 
-# HadCM3B-ESM CMKIP7 Run Setup Instructions
+# HadCM3B-ESM CMIP7 Run Setup Instructions
 
 ## Overview
 
