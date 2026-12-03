@@ -221,6 +221,8 @@ This run should then continue as the control simulation and branching point for 
 
 ## xqojc: 1% COU
 
+This run is the standard CMIP7 1% per year simulation, where atmospheric CO2 increases by 1% per year from the control run start point.
+
 ### Additional MODs
 
 ### required:
@@ -285,31 +287,44 @@ It assumes a start date of 1850
 
 ## xqojd: 1% BGC
 
-Use:
+This run is the C4MIP variant of the CMIP7 1% per year simulation, where atmospheric CO2 increases by 1% per year from the control run start point, but only the biogeochemistry sees the change. The radiation scheme sees a fixed pre-industrial value.
+
+### Required MOD
 
 ```
-/user/home/tw23150/mods/carb_no_rad_presc.mf77
+/home/b56ad/tw23150.b56ad/mods/carb_no_rad_presc.mf77
 ```
 
-All other settings identical to xqojc.
+All other settings identical to xqojc. The **Ocean CO2 file** (co2_conc.dat) is still required. Copy the same one as for the 1% run/xqojc.
 
 ---
 
 ## xqoje: 1% RAD
 
-Use:
+**copy from xqojc / 1% run** (this is easier than copying from the 1% BGC run)
+
+This run is the counterpart C4MIP variant of the CMIP7 1% per year simulation, where atmospheric CO2 increases by 1% per year from the control run start point, but only the radiation sees the change. The biogeochemistry scheme sees a fixed pre-industrial value.
+
+### Required MOD
 
 ```
-/user/home/tw23150/mods/carb_no_veg_presc.mf77
+/home/b56ad/tw23150.b56ad/mods/carb_no_veg_presc.mf77
 ```
+
+### Remove MOD
+
+```
+/home/b56ad/tw23150.b56ad/mods/is92a_co2_vn4.5.mod
+```
+
+The **Ocean CO2 file** (co2_conc.dat) is **NOT**  required for this job, because the ocean does not need to see changing CO2. The ocean CO2 should be set to 284.3 ppm.
+
 
 ---
 
 ## xqojf: 4×CO₂
 
-Copy from:
-
-- xqojb
+**copy from xqojb / control run**
 
 Do **not** copy from the 1% runs.
 
@@ -324,16 +339,16 @@ Reset simulation year:
 Set atmospheric CO₂:
 
 ```
-1.70170e-03
+1.7276e-03
 ```
 
 Set ocean carbon-cycle CO₂:
 
 ```
-1120 ppm
+1137 ppm
 ```
 
-Remember atmosphere and ocean settings must both be updated manually.
+All other settings should be the same as the control run
 
 ---
 
