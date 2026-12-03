@@ -244,13 +244,15 @@ Needs to be set to correct start value and then increase at 1% per year. In:
    -> Atmosphere
      -> Scientific Parameters and Sections
        -> General physics Constants
-       
+
+```
 Entry box: Number of designated years for linear interpolation. 1 minimum.
  Job xqojc: Entry is set to '1'
 Entry box: Number of designated years for subsequent exponential increase. See help.
  Job xqojc: Entry is set to '1'
 Differences in Table Years and % compound growth of CO2 pa in subsequent years.
 >  1851 1.00000
+```
 
 ensure the starting value:
 
