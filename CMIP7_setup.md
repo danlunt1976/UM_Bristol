@@ -146,6 +146,8 @@ Can start from any dump.
 check:
 - Phenology enabled
 - 1-day phenology period
+
+
 change:
 - TRIFFID equilibrium mode - turn on
 - TRIFFID period - set to 1800-day (5 years)
@@ -178,7 +180,7 @@ Consistency between atmosphere and ocean settings is not checked automatically.
 
 ### Notes
 
-- No ocean changes required 
+- No ocean STASH/diag changes required 
 
 ---
 
@@ -192,10 +194,17 @@ Copy from:
 
 - xqoja
 
-Changes:
+### Changes:
+
+-> Atmosphere
+     -> Scientific Parameters and Sections
+       -> Section by section choices
+         -> Vegetation Distribution
 
 - Switch to dynamic TRIFFID
 - TRIFFID period = 10 days
+
+### STASH
 - TTRIFFID profile = 480 timesteps
 
 After completion verify:
@@ -214,53 +223,61 @@ This run should then continue as the control simulation and branching point for 
 
 ### Additional MODs
 
+### required:
 ```
-/user/home/tw23150/Mods/hadcm3lc/print_co2.mf77
+/home/b56ad/tw23150.b56ad/mods/is92a_co2_vn4.5.mod
 ```
-
-Useful diagnostic output.
-
-```
-/user/home/tw23150/Mods/T3E/is92a_co2_vn4.5.mod
-```
-
 Required to allow the ocean model to read the CO₂ pathway.
+
+### optional
+```
+/home/b56ad/tw23150.b56ad/mods/print_co2.mf77
+```
+
+gives useful diagnostic output.
 
 ### CO₂ pathway
 
-Starting value:
+Needs to be set to correct start value and then increase at 1% per year. In:
+
+ -> Model Selection
+   -> Atmosphere
+     -> Scientific Parameters and Sections
+       -> General physics Constants
+       
+Entry box: Number of designated years for linear interpolation. 1 minimum.
+ Job xqojc: Entry is set to '1'
+Entry box: Number of designated years for subsequent exponential increase. See help.
+ Job xqojc: Entry is set to '1'
+Differences in Table Years and % compound growth of CO2 pa in subsequent years.
+>  1851 1.00000
+
+ensure the starting value:
 
 ```
-4.25418e-04
+1850 4.31900e-04
 ```
-
-Configuration:
-
-- linear year count = 1
-- start year = 1850
-- exponential increase begins in 1851
-- growth rate = 1% yr⁻¹
 
 ### Ocean CO₂ file
+
+The ocean CO2 does not automatically follow the atmosphere. It is a _very_ easy and common bug to forget this. The ocean needs to have a data file in the DATAM directory.
 
 Copy:
 
 ```
-/user/home/tw23150/co2_conc.dat
+/home/b56ad/tw23150.b56ad/ancils/CO2/co2_conc_1pc.dat
 ```
+to the run's:
 
-to:
+```
+~/dump2hold/XXXXX/datam/
+```
+(and make sure the copy is called co2_conc.dat)
 
-```
-datam/dump2hold
-```
 
 This file provides the CO₂ pathway to the ocean model.
 
-Possible approaches:
-
-- edit the file to match the simulation start date
-- reset the model start date to 1850
+It assumes a start date of 1850
 
 ---
 
