@@ -21,6 +21,7 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 
 ## Recent Updates
 
+- **2026-12-03** — Revise HadCM3B-ESM setup for CMIP7 - xqoja
 - **2026-12-03** — Enhance HadCM3B-ESM setup documentation
 - **2026-12-03** — Add CMIP7 setup documentation for HadCM3B-ESM
 - **2026-12-03** — Add HadCM3B-ESM workflow link for CMIP7 setup
@@ -30,7 +31,6 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 - **2026-11-11** — Update CMIP7_fcg_volc.md
 - **2026-11-11** — Update steps and examples in Orbit_setup.md
 - **2026-11-11** — Create UM_webpages.md
-- **2026-11-11** — Update PUMA.md
 
 ---
 [How to edit these pages](Editing_guide.md)
