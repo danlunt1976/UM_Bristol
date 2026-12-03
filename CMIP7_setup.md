@@ -1,43 +1,42 @@
 [Back to HadCM3 for CMIP7](HadCM3_CMIP7.md)
 
-# This page documents setting up model runs of HadCM3B-ESM for CMIP7.
-# HadCM3B-ESM Run Setup Instructions
+# HadCM3B-ESM CMKIP7 Run Setup Instructions
 
 ## Overview
 
-These notes are intended to be converted into GitHub Pages documentation.
+Taking the initial run of Paul's test spin-up, **xqifu**, as the baseline. Runs were developed on BC5. Other platforms may require path and configuration changes.
 
-Take the initial run of Paul's test spin-up, **xqifw**, as the baseline. Runs were developed on BC5. Other platforms may require path and configuration changes.
+*TO BE UPDATED GIVEN PAUL'S FINAL SET-UP*
 
-The jobs below build incrementally. The first two jobs are designed to perform a new spin-up if different initial conditions are used.
+The jobs below build incrementally (so each one is built by editing the one before, unless stated otherwise). The first two jobs are designed to perform a new spin-up if different initial conditions are used.
 
 ### Concentration-driven experiments
 
-#### xpzaa / xpzab
+#### xqoja / xqojb
 
 Spin-up and control runs in CO₂ concentration-driven mode.
 
-- **xpzaa**: new spin-up to rapidly equilibrate vegetation.
-- **xpzab**: control configuration, essentially returning to the xqifw setup.
+- **xqoja**: new spin-up to rapidly equilibrate vegetation.
+- **xqojb**: control configuration, essentially returning to the xqifw setup.
 
-#### xpzac–xpzaf
+#### xqojc–xqojf
 
 Sensitivity experiments in CO₂ concentration-driven mode.
 
-##### xpzac: 1% COU
+##### xqojc: 1% COU
 
 Fully coupled experiment.
 
 Atmosphere, ocean and carbon cycle all experience increasing CO₂.
 
-##### xpzad: 1% BGC
+##### xqojd: 1% BGC
 
 Biogeochemically coupled experiment.
 
 - Carbon cycle experiences increasing CO₂.
 - Radiation scheme sees fixed 280 ppm CO₂.
 
-##### xpzae: 1% RAD
+##### xqoje: 1% RAD
 
 Radiatively coupled experiment.
 
@@ -52,7 +51,7 @@ These follow the standard C4MIP feedback experiment design:
 
 The figures from Arora (2020) provide useful benchmarks for comparison.
 
-##### xpzaf: 4×CO₂
+##### xqojf: 4×CO₂
 
 Used to estimate climate sensitivity.
 
@@ -60,7 +59,7 @@ Although less commonly used for carbon-cycle analysis, this experiment is useful
 
 ### Emissions-driven experiments
 
-#### xpzag–xpzaj
+#### xqojg–xqojj
 
 These experiments use interactive atmospheric CO₂.
 
@@ -70,13 +69,13 @@ Key requirements:
 - Pass atmospheric CO₂ concentration to the ocean model.
 - Pass ocean CO₂ fluxes back to the atmosphere.
 
-##### xpzag: Control
+##### xqojg: Control
 
 No prescribed emissions.
 
 CO₂ should remain approximately constant apart from seasonal and longer-term variability.
 
-##### xpzah: Flat-10
+##### xqojh: Flat-10
 
 Constant emissions of:
 
@@ -85,19 +84,19 @@ Constant emissions of:
 
 Run for several hundred years.
 
-##### xpzai: ZEC
+##### xqoji: ZEC
 
 Zero Emissions Commitment experiment.
 
 Emissions cease after a specified branching date.
 
-##### xpzaj: CDR
+##### xqojj: CDR
 
 Carbon Dioxide Removal experiment.
 
 Emissions become negative after branching from the Flat-10 experiment.
 
-##### xpzak
+##### xqojk
 
 Historical and/or future scenario simulation.
 
@@ -113,7 +112,7 @@ Potential additions:
 
 ### Paleo experiments
 
-#### xpzal / xpzam
+#### xqojl / xqojm
 
 Candidate palaeoclimate testbeds.
 
@@ -123,7 +122,7 @@ Time periods to be confirmed.
 
 # Job-by-job Instructions
 
-## xpzaa: Spin-up, Equilibrium TRIFFID
+## xqoja: Spin-up, Equilibrium TRIFFID
 
 Duration:
 
@@ -132,100 +131,58 @@ Duration:
 
 Copy from:
 
-- xqifw
+- xqifu
 
 Can start from any dump.
 
 ### Required modifications
 
-#### Add MOD
-
-```
-/user/home/tw23150/mods/gath_fld_co2.mf77
-```
-
-Required to handle CO₂ passing when gather-field diagnostics use a different grid.
-
-#### Remove MOD
-
-```
-$PV_UPDATES/znamelist_hadcm3m21_land_cc.mod
-```
-
-#### Remove local post-processing script
-
-```
-~ggpjv/scripts/land_cc
-```
-
-### Atmosphere tracer settings
-
-Enable:
-
-```
-Atmosphere → Model Configuration → Tracers
-```
-
-Select:
-
-- ozone tracer
-
-Also select:
-
-```
-1A > Atmospheric tracer advection included
-```
-
-Leave experimental theta-l and qt advection disabled.
-
 ### TRIFFID equilibrium mode
+-> Atmosphere
+     -> Scientific Parameters and Sections
+       -> Section by section choices
+         -> Vegetation Distribution
 
+check:
 - Phenology enabled
 - 1-day phenology period
-- TRIFFID equilibrium mode
-- 1800-day TRIFFID period (5 years)
+change:
+- TRIFFID equilibrium mode - turn on
+- TRIFFID period - set to 1800-day (5 years)
 
-Land-use file:
+### vegetation diagnostics:
 
-```
-qrfrac.disturb.H3Bris.anc
-```
-
-Recommended diagnostics:
-
-- vegetation diagnostics
-- TTRIFFID instantaneous output every 86400 timesteps
+- set TTRIFFID instantaneous output every 86400 timesteps
 
 ### CO₂ settings
 
 Atmospheric CO₂:
 
 ```
-4.25418e-04
+4.319e-04
 ```
 
 Equivalent to:
 
 ```
-280 ppm
+284.3 ppm
 ```
 
 Ocean carbon cycle should also be set to:
 
 ```
-280 ppm
+284.3 ppm
 ```
 
 Consistency between atmosphere and ocean settings is not checked automatically.
 
 ### Notes
 
-- No ocean changes required relative to xqifw.
-- Some STASH changes are needed for CO₂ coupling, documented under xpzag.
+- No ocean changes required 
 
 ---
 
-## xpzab: Dynamic TRIFFID Spin-up
+## xqojb: Dynamic TRIFFID Spin-up
 
 Duration:
 
@@ -233,7 +190,7 @@ Duration:
 
 Copy from:
 
-- xpzaa
+- xqoja
 
 Changes:
 
@@ -253,7 +210,7 @@ This run should then continue as the control simulation and branching point for 
 
 ---
 
-## xpzac: 1% COU
+## xqojc: 1% COU
 
 ### Additional MODs
 
@@ -307,7 +264,7 @@ Possible approaches:
 
 ---
 
-## xpzad: 1% BGC
+## xqojd: 1% BGC
 
 Use:
 
@@ -315,11 +272,11 @@ Use:
 /user/home/tw23150/mods/carb_no_rad_presc.mf77
 ```
 
-All other settings identical to xpzac.
+All other settings identical to xqojc.
 
 ---
 
-## xpzae: 1% RAD
+## xqoje: 1% RAD
 
 Use:
 
@@ -329,11 +286,11 @@ Use:
 
 ---
 
-## xpzaf: 4×CO₂
+## xqojf: 4×CO₂
 
 Copy from:
 
-- xpzab
+- xqojb
 
 Do **not** copy from the 1% runs.
 
@@ -361,7 +318,7 @@ Remember atmosphere and ocean settings must both be updated manually.
 
 ---
 
-## xpzag: Emissions-driven Control
+## xqojg: Emissions-driven Control
 
 Suggested duration:
 
@@ -444,11 +401,11 @@ Note: day-1 coupling fields may be missing and can affect diagnostics but should
 
 ---
 
-## xpzah: Flat-10 Emissions
+## xqojh: Flat-10 Emissions
 
 Branch from:
 
-- xpzag
+- xqojg
 
 Use:
 
@@ -487,7 +444,7 @@ Suggested duration:
 
 ---
 
-## xpzai: Flat10-ZEC
+## xqoji: Flat10-ZEC
 
 Branch:
 
@@ -500,7 +457,7 @@ Configuration:
 
 ---
 
-## xpzaj: Flat10-CDR
+## xqojj: Flat10-CDR
 
 Branch:
 
@@ -522,7 +479,7 @@ ZEC can be extended beyond this if desired.
 
 ---
 
-## xpzak: Historical Run
+## xqojk: Historical Run
 
 Run with:
 
@@ -541,7 +498,7 @@ Add automated post-processing and evaluation:
 
 ## Paleo Experiments
 
-### xpzal / xpzam
+### xqojl / xqojm
 
 Develop a standard test suite for:
 
