@@ -2,13 +2,11 @@
 
 [Requesting IT Support](IT_Support.md)
 
-[Getting_started_with_HadCM3_main](Getting_started_with_HadCM3_main.md)
+[Getting started with HadCM3](Getting_started_with_HadCM3_main.md)
 
 [UMUI jobs in swsvalde](UMUI_jobs_in_swsvalde.md)
 
 [Standard swsvalde UM Model jobs](Standard_swsvalde_UM_Model_jobs.md)
-
-[HadCM3_Workflow](HadCM3_Workflow.md)
 
 [Documentation for clustersubmit](Documentation_for_clustersubmit.md)
 
@@ -21,6 +19,8 @@
 [Documentation for tools](UM_tools_and_generic_tools.md)
 
 [Running paleo simulations with HadCM3](Paleo_HadCM3.md)
+
+[HadCM3 Workflow for XTBG](HadCM3_Workflow_XTBG.md)
 
 [Python on BRIDGE machines](Python_BRIDGE.md)
 

@@ -177,7 +177,7 @@ You should also make yourself familiar with the ACRC webpages:
 https://www.bristol.ac.uk/acrc/high-performance-computing/hpc-documentation-support-and-training/
 
 
-# Overall Summary of running and processing the Unified Model
+# Overall Summary of climate modelling
 
 Climate is the average (and other statistics) of weather. The World Meteorological Organisation defines climate as the 30-year statistics of weather, although there is no scientific basis for the use of 30 years. Frequently, researchers working on modern climate choose a shorter period (10 or 20 years). This allows for a more rapid updating of climate to reflect recent changes but means there is more natural variability in the signal (there is a lot of natural, unforced variability of weather and climate). Lovejoy (2013, 2018) suggests that there is a scientific rationale for using 100 years as the averaging period.
 
@@ -185,7 +185,10 @@ A climate model works by simulating day-to-day weather and then treating the res
 
 In many cases, we do not know the initial state of the climate system, so we often must arbitrarily initialise the state of the atmosphere, ocean, and land surface and then wait until the model reaches a dynamic equilibrium. The atmosphere rapidly comes into equilibrium (within a decade or two). The land surface (especially the deep soil moisture) takes a few decades more. Vegetation can take several centuries to a millennium (boreal forests are slow to grow). The surface ocean responds within a century or two, the deep ocean can take several thousand years (as can ocean biogeochemistry). Hence, we normally run the model for a 'spinup' period to allow the model to reach a dynamic equilibrium and then perform averaging (and other statistics) on a final segment.
 
-For a detailed description of the HadCM3 workflow following an example, see [Example_HadCM3_workflow](Example_HadCM3_workflow.md).
+
+# Example workflow for HadCM3 
+
+For a detailed description of the HadCM3 workflow following an example, see [Getting_started_with_HadCM3_workflow](Getting_started_with_HadCM3_workflow.md).
 
 
 # Other documentation

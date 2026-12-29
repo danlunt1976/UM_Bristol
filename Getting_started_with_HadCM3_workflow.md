@@ -10,7 +10,7 @@ The HadCM3 workflow described through the remainder of this page can be summaris
 1. **Prepare experiment**
 Prepare an experiment job, using the umui (on puma). The umui is a data base which contains all the information about a particular simulation. The umui creates a 5 letter code which becomes the job name and is used in all following work. In UM terminology, the 5 letter is called the RUNID.
 
-2. **Copy to HPC**
+2. **Copy to HPC machine**
 Once the job is prepared, there is a button on the umui which processes the job. This creates a folder (in $HOME/umui_jobs/RUNID on puma) with a set of files that will control the running of the model, based on the information in the umui database. We must transfer this folder onto the HPC machine where we run the job.
 
 3. **Compile executable**
@@ -33,70 +33,11 @@ Finally, you need to process the files to produce the climate means and other di
 
 
 # Detailed workflow
-## 1. Prepare experiment
+## 1. and 2. Prepare experiment and Copy to HPC machine
 
-### (a). The UMUI
-Log on to puma. Note that you must have Xming running for the following to work – Xming allows a remote machine to send windows to your desktop.
+You will first prepare the experiment in the UMUI (Unified Model User Interface), and then copy over to the High Performance Computing (HPC) machine on which you will run the model:
+[Getting_started_with_HadCM3_umui](Getting_started_with_HadCM3_umui.md)
 
-Type (the & sign puts the user interface in the background, so you can continue to type at the command line):
-
-`umui &` 
-
-A grey Gui should pop up. If it doesn’t then check that Xming and putty are correctly set up.
-
-First, we will find some of the models described in the [GMD paper](https://www.geosci-model-dev.net/10/3715/2017/gmd-10-3715-2017.html). They are all owned by user swsvalde.
-
-Click on: Search –> Filter, and set Owner = swsvalde,\[USER\] 
-
-Where \[USER\] is your username on puma.  This will show your experiments, and those owned by swsvalde.  In 'umui language', an 'Experiment' is a folder that contains a number of 'Jobs'.  A Job is the same as a model simulation. To view the jobs in an experiment, click on the folder symbol. 
-
-To view a job, click: File --> Open read only
-*Note: Make sure that only the job you want to view is highlighted!*
-
-You can now explore different sections to see how the job has been set up (e.g. to see which gravity wave drag scheme is used, look under: Model Selection --> Atmosphere --> Scientific Parameters and Sections --> Section by section choices --> Gravity wave drag. Click on the green square to open a new window with containing information about the gravity wave drag scheme.)
-
-### (b). Setting up a simulation
-In this example, I will be using the 'tdaag' job (i.e. job 'g' from the experiment 'tdaa') as a starting point. It is very rare to create a new job from scratch, you will always copy an existing job and then make changes from there.
-
-To first create an empty experiment folder, click on: Experiment –> New
-Enter an experiment description (remember that an experiment is a folder of jobs), and you will automatically be given a unique code for your folder. In my case, I created a new experiment with ID xqgf.
-
-To copy an existing job into your experiment folder, highlight the destination experiment folder, also highlight the job to copy from. Then click on: Job –> Copy. Choose an identifier (i.e. last character of the job name) for the new Job. 
-I have now created a new job called xqgfa which is a direct copy of tdaag.
-
-*Note: you may also wish to make a second copy to edit, keeping your first copy as an identical replica of the standard run, but that is up to you. In my case, I created a fresh copy - xqgfb*
-
-You can now make changes to your job - In this example I will be changing the length of the run.
-
-Highlight your job and click: File --> open read write
-
-Now I go to: Model Selection --> Sub-Model Independent --> Start Date and Run Length Options.
-In this window the Target run length is set to 100y 1m (*Note: the extra month ensures a complete final year*). I now change this to 10y 1m to bring the end date up to 2025.
-
-Click on Close at the bottom of the window, and then Save at the bottom of the Job window. Your job is now saved in the umui system. To output the model scripts, click on Process at the bottom of the window.
-
-You can use the “Difference” function to explore the difference between to simulations. Try this to check the changes that you have just made. Highlight both jobs you want to compare, and then go to:
-Job --> Difference --> Long --> No
-*Note: This is also a useful way to compare other jobs and double check that they are doing what you think they are doing!!*
-
-Close the umui, and return to your puma2 terminal. If you now look in your umui_jobs directory (i.e. `ls ~/umui_jobs`) you will see a new directory with the same name as your new job (in my case `~/umui_jobs/xqgfb`). If you look within this new directory, you will find the Bash scripts that run the model.
-
-You've now set up your first model run!!
-
-## 2. Copy to HPC
-
-The folder created by umui needs to be transferred to the HPC machine. To do this, you need to do one or two copies depending on which machine your id_rsa.puma was created. From this machine, type:
-	`scp -rp archer2:umui_jobs/[JOB_ID] ~/umui_jobs`
-
-So, in my case:
-	`scp -rp archer2:umui_jobs/xqgfb ~/umui_jobs`
-
-If this machine is not the HPC, then do
-	`scp -rp ~/umui_jobs/[JOB_ID] bc4:umui_jobs`
-
-*Note: Use bc4 for BlueCrystal, use bp14 for BluePebble.*
-
-You should now have the Job folder on the HPC machine.
 
 ## 3.  Compile executable
 
