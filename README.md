@@ -21,6 +21,7 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 
 ## Recent Updates
 
+- **2026-12-29** — changes for ESM
 - **2026-12-29** — ESM changes
 - **2026-12-29** — main to Main
 - **2026-12-29** — New files etc and edits for ESM
@@ -30,7 +31,6 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 - **2026-12-29** — Update IT_Support.md
 - **2026-12-29** — Update Collaborations_scotese.md
 - **2026-12-29** — Update BC5_running.md
-- **2026-12-29** — ESM unit - initial upload
 
 ---
 [How to edit these pages](Editing_guide.md)
