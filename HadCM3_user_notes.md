@@ -30,7 +30,7 @@
 
 [Orbit Setup](Orbit_setup.md)
 
-[Dan notes](Dan_notes.md)
+[HadCM3 DeepMIP simulations](HadCM3_DeepMIP.md)
 
 [Workshops](Workshops)
 
