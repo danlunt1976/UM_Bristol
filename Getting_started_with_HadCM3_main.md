@@ -18,21 +18,13 @@ We use a variety of different computers for running and processing climate model
 
 (a) BRIDGE servers. These are used for most day-to-day analysis of model simulations. We have a number of machines, called after geological periods (eocene.ggy.bris.ac.uk, triassic.ggy.bris.ac.uk, silurian.ggy.bris.ac.uk, anthropocene.ggy.bris.ac.uk). To get an account on these machines, please contact your supervisor/PI.  Note that any data put on the BRIDGE servers is not personal and will be handed over to your supervisor/PI when you leave.
 
-(b) Bluepebble.  See [Obtaining_accounts_Bluepebble](Obtaining_accounts_Bluepebble.md).  In addition, you may also need to email ACRC because you need to ask them to create a folder: /bp1/geog-tropical/users/(your username). Also ask to be added to the s-tropical group. Cc [p.j.valdes@bristol.ac.uk](mailto:p.j.valdes@bristol.ac.uk) on your email since they need to confirm additions.
+(b) Bluepebble is one of the UoB machines that we use to run the UM.  You can find out how to obtain an account on Bluepebble, and how to log in, here: [Obtaining_accounts_Bluepebble](Obtaining_accounts_Bluepebble.md).  In addition, if you are a PhD student or postdoc and will be carrying out more than just a few short simulations, you will also need to obtain access to more diskspace, by emailing ACRC to ask them to create a folder: /bp1/geog-tropical/users/(your username). Also ask to be added to the s-tropical group. Make sure that you cc [p.j.valdes@bristol.ac.uk](mailto:p.j.valdes@bristol.ac.uk) on your email since ACRC need to confirm additions.
 
-(c) Bluecrystal Phase 5: This is another UoB machine used for running the model.  You can find out how to obtain an account on it here: [BC5_running](BC5_running.md).
+(c) Bluecrystal Phase 5: This is another UoB machine used for running the model.  You can find out how to obtain an account on BC5, and how to log in, here: [BC5_running](BC5_running.md).
 
-(d) Cirrus.  "Cirrus” is the machine that is a portal to puma2 (see below). To obtain an account on Cirrus: [Obtaining_accounts_cirrus](Obtaining_accounts_cirrus.md). To get access to Cirrus, you need to have an account on the SAFE system.  Instructions for accessing Cirrus are here: [https://docs.cirrus.ac.uk/user-guide/connecting/](https://docs.cirrus.ac.uk/user-guide/connecting/).  In brief, once you have uploaded your public key to the SAFE system and set up MFA, you can simply do: `ssh -Y login.cirrus.ac.uk -i ~/.ssh/id_rsa_cirrus` (assuming you named your public key id_rsa_cirrus).
+(d) Cirrus.  This is the machine that is a portal to puma2 (see below). You can find out how to obtain an account on Cirrus, and how to login, here: [Obtaining_accounts_cirrus](Obtaining_accounts_cirrus.md). 
 
-(e) Puma2.  ”puma2” is the machine that holds a database of (almost) all Met Office Unified Model (UM) climate simulations ever carried out in universities in the UK.  It is also the machine from which we set up and submit simulations.  puma2 is part of the Archer(now Cirrus) national computing resources. To get access to puma, you need to have an account on archer2(now cirrus). Instructions for access the system are here: [https://cms.ncas.ac.uk/puma2/](https://cms.ncas.ac.uk/puma2/) (although these are currently for via archer2, not via cirrus).
-
-I would strongly recommend that you choose the same username on puma/archer/cirrus as at Bristol. It makes life simpler.
-
-In order to access the system, you need to create a ssh-key from one of our servers. The new system allows multiple such keys. I would suggest you do this on bluecrystal but also on our BRIDGE servers. To create the key, on bluecrystal and/or BRIDGE server type:
-
-`ssh-keygen -t rsa -f ~/.ssh/id_rsa_puma2`
-
-The resulting key needs to be sent to archer(cirrus), following the instructions in the NCAS website above.
+(e) PUMA2.  This is the machine that holds a database of (almost) all Met Office Unified Model (UM) climate simulations ever carried out in universities in the UK.  It is also the machine on which we set up simulations.  You can find out how to obtain an account on PUMA2, and how to login, here: [Obtaining_accounts_puma2](Obtaining_accounts_puma2.md)
 
 (f) You also need access to our webpage server. Go to: [https://www.paleo.bristol.ac.uk/](https://www.paleo.bristol.ac.uk/).   This gives you access to all of our model simulations. This is almost overwhelming since over the last 30 years we have performed about 50000 simulations!!!  More details about the web page can be found here: [https://www.paleo.bristol.ac.uk/ummodel/scripts/papers/Using_BRIDGE_webpages.pdf](https://www.paleo.bristol.ac.uk/ummodel/scripts/papers/Using_BRIDGE_webpages.pdf)
 

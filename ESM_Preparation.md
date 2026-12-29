@@ -7,11 +7,11 @@
 
 In preparation for the first session, it will be very useful for you to carry out some preparatory work.
 
-The preparatory work is in 3 stages: 
+The preparatory work is in 3 stages:  
 
-(1) Obtaining an account on the UoB supercomputer, Bluepebble
-(2) Learning some Linux
-(3) Obtaining other accounts, and setting up your accounts
+(1) Obtaining an account on the UoB supercomputer, Bluepebble  
+(2) Learning some Linux commands (an operating system used by all climate modellers)  
+(3) Obtaining other accounts, and setting up your accounts  
 
 
 ### Obtaining a Bluepebble account
@@ -22,6 +22,16 @@ It is really important that you learn some basic Linux before going any further:
 [Getting started with Linux](Getting_started_with_HadCM3_Linux.md)
 
 ### Obtaining other accounts, and setting up your accounts
-You will also need to obtain an account on two external machines, cirrus and puma, which host the UK-wide database of all HadCM3 simulations, so that  you can run the "Unified Model User Interface":  [Obtaining_accounts_cirrus](Obtaining_accounts_cirrus.md).
+You will also need to obtain accounts on two external machines, cirrus and PUMA2.  PUMA2 hosts the UK-wide database of all HadCM3 simulations, so that you can run the "Unified Model User Interface", and Cirrus is a 'gateway' to PUMA2:  You can find out how to obtain an account on Cirrus, and how to login here: [Obtaining_accounts_cirrus](Obtaining_accounts_cirrus.md) , and on PUMA2 here: [Obtaining_accounts_puma2](Obtaining_accounts_puma2.md) .  
 
-We will also need to do some basic setup on your bluepebble and cirrus/puma accounts:
+We will also need to do some basic setup on your bluepebble and PUMA2 accounts.
+
+Firstly, log in to bluepebble, and type: 
+`~ggpjv/swsvalde/etc/setup_system`
+Press return (default yes) for all questions.
+
+Secondly, log in to puma2, and type:
+`~swsvalde/etc/setup_system`
+Press return (default yes) for all questions.
+
+Once you have done all this, if you type ```umui &``` on PUMA2, then a grey-coloured gui (the 'UMUI') should appear.  If this happens, and the UMUI menus are all readable and click-able, then all is good and you have finished your preparation!

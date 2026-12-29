@@ -5,6 +5,12 @@
 ## Main page
 
 
+### Overview
+The Earth System Modelling course consists of a series of sessions, which are made up of practicals and short lectures.  The unit is very hands-on, and the main focus is on the practicals - you will primarily learn by doing!
+
+Specifically, you will learn to run the climate model HadCM3, which is a particular version of the UK Met Office Unified Model (UM). HadCM3 is being submitted by our research group, BRIDGE, to the next round of the Coupled Model Intercomparison Project, CMIP7, which directly informs the IPCC.  I believe that you are the only MSc students in the world who will be taught to run a CMIP7 model!  Once you have learnt to run the model, you will have the opportunity to design, carry out, and analyse climate simulations of your own choosing.  The unit will be assessed through your presentation of these simulations.
+
+
 ### Timetable
 
 | Week | Date              | Time    | Room    | Activity           |
@@ -26,10 +32,10 @@
 
 ### Assessments
 
-| Week | Date              | Assessment         |
-| ---- | ----------------- | ------------------ |
-| 20   | Thursday 11th Mar | Group Presentation |
-| 24   | Tuesday 27th Apr  | Written Report     |
+| Week | Date              | Assessment                                 |
+| ---- | ----------------- | ------------------------------------------ |
+| 20   | Thursday 11th Mar | Group Presentation of standard simulations |
+| 24   | Tuesday 27th Apr  | Written Report of individual simulations   |
 
 
 ### Overview

@@ -23,14 +23,14 @@ Linux requires commands to be typed at the command line (followed by the Return 
 
 ## Accessing pop-up windows
 
-In order to use a standard Linux text editor, emacs, as well as to use the "Unified Model User Interface", you will need to allow 'gui's (graphical user interface, i.e., windows-type) programs to display through an environment called X11. 
+In order to use a standard Linux text editor, emacs (see below), as well as to use the "Unified Model User Interface", you will need to allow 'gui's (graphical user interface, i.e., windows-type) programs to display through an environment called X11. 
 
 The program ‘Xming’ (the X11 environment for Windows) should already be installed on your UoB PC.  If not, you could try logging into the student remote desktop, instead of directly via your PC:
 [https://www.bristol.ac.uk/it-services/advice/homeusers/remote/studentdesktop](https://www.bristol.ac.uk/it-services/advice/homeusers/remote/studentdesktop), and access PuTTY and Xming from there.
 
 First start Xming running by searching for it on your PC and starting it.  If this is running correctly, the Xming icon will appear on the right of the windows taskbar.
 
-If all is running correctly then if you type ```xclock &``` at the Linux ssh command line, then a clock window should pop-up on your screen (the ```&``` symbol puts the Linux command in the background and allows you to type other commands.  If you forget the ```&``` symbol then you will need to 'escape' by typing ```CTRL-c```, and the clock will close).
+If all is running correctly then if you type ```xclock &``` at the Linux ssh command line, then a clock window should pop-up on your screen (the ```&``` symbol puts the Linux command in the background and allows you to type other commands.  If you forget the ```&``` symbol then you will need to 'escape' by typing ```CTRL-c``` before typing any other commands, and the clock will close).
 
 #### Note: 
 The version of Xming on the standard UoB machines does not always work correctly.  As such, you may need to install the free Xming package that can be found at:
@@ -40,13 +40,15 @@ and also download and install the Xming fonts:
 
 ## Editing text files using emacs
 
-
+Under Windows, the most ubiquitous text editor is Microsoft Word.  However, Word is not available on Linux machines, and in addition it adds a huge amount of spurious meta-data to files that (a) waste space and (b) are not needed for most files you will write under Linux, such as simple scripts.  As such, Linux programmers use other text editors.  Some of these are quite 'hardcore', such as 'vi' or 'nano'  in that they look nothing like Word, and require you to learn lots of key shortcuts, but are very fast and efficient.  However, I recommend that you start by using 'emacs', which is good for beginners.   
 
 
 ## Finally...
 
-The ACRC also provides some training courses and tutorials, including HPC, Linux, Python and R, etc. You can take a look here: [ACRC Training](https://www.bristol.ac.uk/acrc/training/)
+**Before going any further, try the online courses and activities above, until you feel that you are confident using Linux.  In particular, make sure that you can write and edit text files using emacs, move around your directory structures, copy files, move files, and delete files, as these are all needed to be able to run the UM.**
 
-**Before going any further, try the online courses and activities above, until you feel that you are confident using Linux.  In particular, make sure that you can write and edit text files using emacs, move around your directory structures, copy files, move files, and delete files.**
+Note that the ACRC also provides some training courses and tutorials, including HPC, Linux, Python and R, etc.  If you are interested then you can take a look here: [ACRC Training](https://www.bristol.ac.uk/acrc/training/)
+
+
 
 
