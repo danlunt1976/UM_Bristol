@@ -10,6 +10,9 @@ There is a [dedicated page for BC5](https://docs.isambard.ac.uk/user-documentati
 I initially set up a new project called "BC5 HadCM3" following the instructions [here](https://apply.isambard.ac.uk/bristol/) .
 However, in the end I joined via an invite from SH to the 'BC5 Testing' project, and mostly you would be joining an existing project via an invitation from a PI, that arrived by email. 
 
+## Adding resource to a project
+https://apply.isambard.ac.uk/bristol/
+
 ## Creating an account
 
 There are instructions on how to get an account [here](https://docs.isambard.ac.uk/user-documentation/tutorials/setup/).
