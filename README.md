@@ -21,6 +21,9 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 
 ## Recent Updates
 
+- **2026-12-29** — Update IT_Support.md
+- **2026-12-29** — Update Collaborations_scotese.md
+- **2026-12-29** — Update BC5_running.md
 - **2026-12-29** — ESM unit - initial upload
 - **2026-12-03** — Adjust ocean carbon-cycle CO₂ value
 - **2026-12-03** — Enhance CMIP7_setup.md with simulation details
@@ -28,9 +31,6 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 - **2026-12-03** — Fix typo in CMIP7 setup instructions header
 - **2026-12-03** — Revise CO₂ pathway and ocean model configurations
 - **2026-12-03** — Revise HadCM3B-ESM setup for CMIP7 - xqoja
-- **2026-12-03** — Enhance HadCM3B-ESM setup documentation
-- **2026-12-03** — Add CMIP7 setup documentation for HadCM3B-ESM
-- **2026-12-03** — Add HadCM3B-ESM workflow link for CMIP7 setup
 
 ---
 [How to edit these pages](Editing_guide.md)
