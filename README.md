@@ -21,6 +21,7 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 
 ## Recent Updates
 
+- **2026-12-29** — More ESM changes
 - **2026-12-29** — ESM changes
 - **2026-12-29** — new name for dans notes
 - **2026-12-29** — New files for ESM
@@ -30,7 +31,6 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 - **2026-12-29** — ESM unit - initial upload
 - **2026-12-03** — Adjust ocean carbon-cycle CO₂ value
 - **2026-12-03** — Enhance CMIP7_setup.md with simulation details
-- **2026-12-03** — Update CMIP7_setup.md with interpolation instructions
 
 ---
 [How to edit these pages](Editing_guide.md)
