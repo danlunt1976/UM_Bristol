@@ -33,8 +33,8 @@ All requests for support should go through one of three routes:
 
 ## Day-to-day user support
 
-* ~freeze wiki to read-only: [http://paleo-wikis.ggy.bris.ac.uk/wiki/bridge/](http://paleo-wikis.ggy.bris.ac.uk/wiki/bridge/)~ and switch to static copy.  David tested and just need to move to new location. 
-* Wiki - prior to freezing.... check mechanism for updates to the user quota stats page: [http://paleo-wikis.ggy.bris.ac.uk/wiki/bridge/Computing/StorageStats#Pliocene] and add to new machines.
+* ~freeze wiki to read-only: [http://paleo2-wikis.ggy.bris.ac.uk/wiki/bridge/](http://paleo2-wikis.ggy.bris.ac.uk/wiki/bridge/)~ and switch to static copy.  David tested and just need to move to new location. 
+* Wiki - prior to freezing.... check mechanism for updates to the user quota stats page: [http://paleo2-wikis.ggy.bris.ac.uk/wiki/bridge/Computing/StorageStats#Pliocene] and add to new machines.
 * Miocene needs new batteries.  David to order new ones.
 * IDL standard libraries in one place.
 * deepmip/umbrella from wordpress to campuspress?  pros/cons...?
