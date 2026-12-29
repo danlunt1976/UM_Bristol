@@ -38,7 +38,7 @@ Specifically, you will learn to run the climate model HadCM3, which is a particu
 | 24   | Tuesday 27th Apr  | Written Report of individual simulations   |
 
 
-### Overview
+### Content
 
 | Session | Lecture Content                                                                                       | Practical Content                                                                                                                                            |
 | ------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |

@@ -32,6 +32,7 @@
 
 [HadCM3 DeepMIP simulations](HadCM3_DeepMIP.md)
 
-[Workshops](Workshops)
+[Workshops](Workshops.md)
 
+[Earth System Modelling GEOGM0075 unit](ESM_Main.md)
 

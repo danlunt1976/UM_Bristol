@@ -1,4 +1,5 @@
-
+[Back to HadCM3_user_notes](HadCM3_user_notes.md)
+[Back to ESM Main page](ESM_Main.md)
 # Obtaining an account on PUMA2
 
 ”puma2” is the machine that holds a database of (almost) all Met Office Unified Model (UM) climate simulations ever carried out in universities in the UK.  It is also the machine on which we set up simulations.  puma2 is part of the Archer(now Cirrus) national computing resources. To get access to puma, you need to have an account on archer2(now cirrus). Instructions for access the system are here: [https://cms.ncas.ac.uk/puma2/](https://cms.ncas.ac.uk/puma2/) (although these are currently for via archer2, not via cirrus).
