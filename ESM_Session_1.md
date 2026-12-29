@@ -1,6 +1,6 @@
 [Back to ESM Main page](ESM_main.md)
 
-# Earth System Modelling - M0075
+# Earth System Modelling - GEOGM0075
 
 ## Session 1
 

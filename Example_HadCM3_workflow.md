@@ -1,7 +1,7 @@
 [Back to HadCM3_user_notes](HadCM3_user_notes.md)
 
 # Introduction
-Below is a full description of the HadCM3 workflow from start to finish, following an example experiment. Before going through this example, make sure that you have completed all of the setup steps listed in [Getting_started_with_HadCM3](Getting_started_with_HadCM3.md).
+Below is a full description of the HadCM3 workflow from start to finish, following an example experiment. Before going through this example, make sure that you have completed all of the setup steps listed in [Getting_started_with_HadCM3_main](Getting_started_with_HadCM3_main.md).
 
 # Overall Process
 
