@@ -2,6 +2,6 @@
 
 # Earth System Modelling - M0075
 
-## Introduction
+## Session 1
 
 

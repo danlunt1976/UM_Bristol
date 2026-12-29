@@ -33,16 +33,16 @@
 
 ### Overview
 
-| Session     | Lecture Content                                                                              | Practical Content                              |
-| ----------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------- |
-| Preparation |                                                                                              | - Learning some Linux<br>- Setting up accounts |
-| 1           | - Unit overview<br>- Motivation and History of Earth System Modelling<br>- The model: HadCM3 | - The Unified Model User Interface             |
-| 2           |                                                                                              |                                                |
-| 3           |                                                                                              |                                                |
-| 4           |                                                                                              |                                                |
-| 5           |                                                                                              |                                                |
-| 6           |                                                                                              |                                                |
-| 7           |                                                                                              |                                                |
-| 8           |                                                                                              |                                                |
-| 9           |                                                                                              |                                                |
-| 10          |                                                                                              |                                                |
+| Session | Lecture Content                                                                                       | Practical Content                                                                                                     |
+| ------- | ----------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| 0       |                                                                                                       | - Learning some Linux<br>- Setting up accounts                                                                        |
+| 1       | - Unit overview<br>- Motivation and History of Earth System Modelling<br>- Intro to the model: HadCM3 | - The Unified Model User Interface<br>- Compiling your first job<br>- The source code<br>- Running your first job<br> |
+| 2       | - More info on HadCM3                                                                                 | - Simple visualisation: xconv<br>- A longer simulation                                                                |
+| 3       |                                                                                                       | - Data processing: climatologies<br>- Intermediate visualisation: panoply                                             |
+| 4       | - CMIP and historical forcings                                                                        | - Your first 'historical' simulation                                                                                  |
+| 5       |                                                                                                       | - Sensitivity studies 1: Changing 'boundary conditions'                                                               |
+| 6       |                                                                                                       | - Sensitivity studies 2: Changing model parameters                                                                    |
+| 7       |                                                                                                       | - Your own experiments A                                                                                              |
+| 8       |                                                                                                       | - Your own experiments B                                                                                              |
+| 9       |                                                                                                       | - Your own experiments C                                                                                              |
+| 10      |                                                                                                       | - Your own experiments D                                                                                              |
