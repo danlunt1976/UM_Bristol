@@ -2,7 +2,9 @@
 
 [Requesting IT Support](IT_Support.md)
 
-[Getting started with HadCM3](Getting_started_with_HadCM3_main.md)
+[Getting started with HadCM3 - intro and setup](Getting_started_with_HadCM3_setup.md)
+
+[Getting started with HadCM3 - workflow](Getting_started_with_HadCM3_workflow.md)
 
 [UMUI jobs in swsvalde](UMUI_jobs_in_swsvalde.md)
 
