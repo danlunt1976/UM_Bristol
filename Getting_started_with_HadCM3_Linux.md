@@ -31,7 +31,7 @@ The program ‘Xming’ (the X11 environment for Windows) should already be inst
 
 First start Xming running by searching for it on your PC and starting it.  If this is running correctly, the Xming icon will appear on the right of the windows taskbar.
 
-If all is running correctly then if you type ```xclock &``` at the Linux ssh command line, then a clock window should pop-up on your screen (the ```&``` symbol puts the Linux command in the background and allows you to type other commands.  If you forget the ```&``` symbol then you will need to 'escape' by typing ```CTRL-c``` before typing any other commands, and the clock will close).
+If all is running correctly then if you type `xclock &` at the Linux ssh command line, then a clock window should pop-up on your screen (the `&` symbol puts the Linux command in the background and allows you to type other commands.  If you forget the `&` symbol then you will need to 'escape' by typing `CTRL-c` before typing any other commands, and the clock will close).
 
 #### Note: 
 The version of Xming on the standard UoB machines does not always work correctly.  As such, you may need to install the free Xming package that can be found at:

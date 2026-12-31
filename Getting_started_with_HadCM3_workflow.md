@@ -7,11 +7,11 @@ Below is a full description of the HadCM3 workflow from start to finish, followi
 
 The HadCM3 workflow described through the remainder of this page can be summarised in the following steps:
 
-1. **Prepare experiment**
-Prepare an experiment job, using the umui (on puma). The umui is a data base which contains all the information about a particular simulation. The umui creates a 5 letter code which becomes the job name and is used in all following work. In UM terminology, the 5 letter is called the RUNID.
+1. **Prepare Experiment and Job**
+Prepare an Experiment and Job, using the umui (on puma). The umui is a data base which contains all the information about a particular simulation. The umui creates a 5 letter code which becomes the Job name and is used in all following work. In UM terminology, the 5 letter is called the RUNID.
 
 2. **Copy to HPC machine**
-Once the job is prepared, there is a button on the umui which processes the job. This creates a folder (in $HOME/umui_jobs/RUNID on puma) with a set of files that will control the running of the model, based on the information in the umui database. We must transfer this folder onto the HPC machine where we run the job.
+Once the Job is prepared, there is a button on the umui which processes the job. This creates a folder (in $HOME/umui_jobs/RUNID on puma) with a set of files that will control the running of the model, based on the information in the umui database. We must transfer this folder onto the HPC machine where we run the job.
 
 3. **Compile executable**
 On the HPC machine, we first must create an 'executable' file for the model itself. We do this be submitting the job to 'compile' the code (which is mainly in Fortran) into an executable. It is this executable that we will run. Creating the executable can take between an hour and 12 hours to complete.
@@ -33,9 +33,9 @@ Finally, you need to process the files to produce the climate means and other di
 
 
 # Detailed workflow
-## 1. and 2. Prepare experiment and Copy to HPC machine
+## 1. and 2. Prepare Experiment and copy to HPC machine
 
-You will first prepare the experiment in the UMUI (Unified Model User Interface), and then copy over to the High Performance Computing (HPC) machine on which you will run the model:
+You will first prepare the Experiment and Job in the UMUI (Unified Model User Interface), and then copy over to the High Performance Computing (HPC) machine on which you will run the model:
 [Getting_started_with_HadCM3_umui](Getting_started_with_HadCM3_umui.md)
 
 

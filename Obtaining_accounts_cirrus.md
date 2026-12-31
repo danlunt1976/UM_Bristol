@@ -14,12 +14,12 @@ Go to Login accounts → Request login account, select the "n02" project and cli
 Choose your username - things will be a lot easier if you use the same username as your UoB account (and the same username as your Archer2 account if you have one).
 
 Upload an 'SSH public key', created on the machine that you wish to log in from (e.g. bluepebble or holocene4).  To do this:
-* first create a public key on the machine you wish to log in from.  For example, when logged into holocene4/bluepebble, type: ```ssh-keygen -t rsa -f ~/.ssh/id_rsa_cirrus``` and then your passphrase.  This creates a file 'id_rsa_cirrus' in your ~/.ssh directory.
+* first create a public key on the machine you wish to log in from.  For example, when logged into holocene4/bluepebble, type: `ssh-keygen -t rsa -f ~/.ssh/id_rsa_cirrus` and then your passphrase.  This creates a file 'id_rsa_cirrus' in your ~/.ssh directory.
 * You now need to transfer this file from the Linux machine to your PC,in order to then upload it to SAFE.  The easiest way of doing this is to use the Windows application WinSCP on your UoB PC.  This allows you to explore your files on the Linux machine, and to drag-drop files from the Linux machine to your UoB PC. 
 
 Once your account on Cirrus is approved, you need to log into SAFE, go to USER@eidf under 'Login accounts', and set up a multi-factor-authentication (MFA) token (e.g. using Microsoft Authenticator on your mobile phone).  
 
-Once you have done all this, to actually log in to Cirrus, you can simply type: ```ssh -Y login.cirrus.ac.uk -i ~/.ssh/id_rsa_cirrus``` from the Linux machine (assuming you named your public key id_rsa_cirrus as above).  
+Once you have done all this, to actually log in to Cirrus, you can simply type: `ssh -Y login.cirrus.ac.uk -i ~/.ssh/id_rsa_cirrus` from the Linux machine (assuming you named your public key id_rsa_cirrus as above).  
 
 More details are here: [https://docs.cirrus.ac.uk/user-guide/connecting/](https://docs.cirrus.ac.uk/user-guide/connecting/). 
 

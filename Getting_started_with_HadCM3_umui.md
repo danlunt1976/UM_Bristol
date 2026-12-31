@@ -32,7 +32,7 @@ You can now explore different sections of the UMUI to see how the Job has been s
 In this example, we will be using the 'tdaag' job (i.e. Job 'g' from the experiment 'tdaa') as a starting point. It is very rare to create a new job from scratch, you will always copy an existing job and then make changes from there.
 
 To first create an empty experiment folder, click on: "Experiment / New"
-Enter an experiment description (remember that an Experiment is a folder of Jobs), and you will automatically be given a unique code for your folder. In my case, I created a new experiment with ID xqgf.
+Enter an experiment description (remember that an Experiment is a folder of Jobs), and you will automatically be given a unique code for your folder. In my case, I created a new experiment with the name xqgf.
 
 To copy an existing Job into your Experiment folder, highlight the destination Experiment folder, and also highlight the Job to copy from. Then click on: "Job / Copy". Choose an identifier (i.e. the last character of the job name) for the new Job.  In my case, I have now created a new job called xqgfa which is a direct copy of tdaag.
 
@@ -49,22 +49,25 @@ Click on "Close" at the bottom of the window, and then "Save" at the bottom of t
 
 We now need to create a set of files that will be used to start the simulations running on the HPC machine.  To output these model files, open your Job again, and click on "Process" at the bottom of the window.
 
-Close the UMUI, and return to your PUMA2 Linux terminal. If you now look in your umui_jobs directory (i.e. `ls ~/umui_jobs`) you will see a new directory with the same name as your new Job (in my case `~/umui_jobs/xqgfb`). If you look within this new directory, you will find the overarching files that are used to initialise and run and the model.
+Close the UMUI, and return to your PUMA2 Linux terminal. If you now look in your umui_jobs directory (i.e. `ls ~/umui_jobs`) you will see a new directory with the same name as your new Job (i.e. ```~/umui_jobs/[EXP]``` ; in my case `~/umui_jobs/xqgfb`). If you look within this new directory, you will find the overarching files that are used to initialise and run and the model.  
 
 You have now set up your first model simulation!!
 
-## 2. Copy to HPC
+### Copy umui_jobs/\[EXP\]to the HPC machine
 
-The folder created by umui needs to be transferred to the HPC machine. To do this, you need to do one or two copies depending on which machine your id_rsa.puma was created. From this machine, type:
-	`scp -rp archer2:umui_jobs/[JOB_ID] ~/umui_jobs`
+The folder created by the umui, i.e. ```~/umui_jobs/[EXP]``` , needs to be transferred to the HPC machine on which you will run your simulations. 
 
-So, in my case:
-	`scp -rp archer2:umui_jobs/xqgfb ~/umui_jobs`
+To do this, log into the HPC machine (e.g. bluepebble) and first ensure that you have a directory 'umui_jobs' in your home directory on that machine.  
 
-If this machine is not the HPC, then do
-	`scp -rp ~/umui_jobs/[JOB_ID] bc4:umui_jobs`
-
-*Note: Use bc4 for BlueCrystal, use bp14 for BluePebble.*
+Assuming that you have key-pairs set up between the HPC machine and Cirrus, and that you have set up a link in your Cirrus home directory pointing to your PUMA2 umui_jobs folder, then type:
+`scp -i ~/.ssh/id_rsa_cirrus -rp login.cirrus.ac.uk:umui_jobs/[JOB_ID] ~/umui_jobs/`
+(you will be asked for your passphrase and MFA)
 
 You should now have the Job folder on the HPC machine.
+
+#### Note:
+If you are a PhD student or postdoc, and have set up your accounts in the usual way for our BRIDGE research work, then you can do this more efficiently by not using the `-i ~/.ssh/id_rsa_cirrus` option.  However, if you have set up your key pairs to Cirrus from the BRIDGE machines, you may need to first copy over the files onto the BRDGE machines first, and then onto the HPC machine, e.g. using:
+`scp -rp ~/umui_jobs/[JOB_ID] bp14:umui_jobs`
+
+
 
