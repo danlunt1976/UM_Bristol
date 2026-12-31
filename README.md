@@ -21,6 +21,7 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 
 ## Recent Updates
 
+- **2026-12-31** — ESM changes again
 - **2026-12-31** — ESM changes
 - **2026-12-29** — changes for ESM
 - **2026-12-29** — ESM changes
@@ -30,7 +31,6 @@ Documentation for the Bristol version of the UK Met Office Unified Model.
 - **2026-12-29** — new name for dans notes
 - **2026-12-29** — New files for ESM
 - **2026-12-29** — Update IT_Support.md
-- **2026-12-29** — Update Collaborations_scotese.md
 
 ---
 [How to edit these pages](Editing_guide.md)
